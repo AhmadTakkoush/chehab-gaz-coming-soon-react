@@ -5,7 +5,7 @@ function App() {
     <div className="app">
       <div className="container">
         <div className="logo-container">
-          <img src="/logo.png" alt="Chehab Gaz Logo" className="logo" />
+          <img src="/images/logo.png" alt="Chehab Gaz Logo" className="logo" />
         </div>
         
         <h1 className="title">Chehab Gaz</h1>
